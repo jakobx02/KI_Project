@@ -10,3 +10,7 @@ Check urls and generate JSON/xml file to import into Blacklisting
 
 Idee 4: CTU-13 Dataset:
 Dataset of a botnet mixed with real traffic 
+
+Idee 5: Can misleading code comments fool an AI security code reviewer?
+
+Idee 6: Does a prompt injection guard generalize? Testing an AI guard on unseen sources, languages and disguises
